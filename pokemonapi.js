@@ -2,7 +2,7 @@ const http = require('http');
 const fs = require('fs');
 const url = require('url');
 const path = require('path');
-const port_path = process.env.PORT||8080
+const port_path = process.env.PORT||10000
 const basepath = `${__dirname}`;
 const index = fs.readFileSync(path.join(basepath, 'pokemon.html'), 'utf-8');
 const pokecard = fs.readFileSync(path.join(basepath, 'cards.html'), 'utf-8');
@@ -34,4 +34,5 @@ const server = http.createServer(function (request, response) {
 server.listen(port_path, function () {
     console.log('Server running at http://127.0.0.1:8000');
 });
+
 
